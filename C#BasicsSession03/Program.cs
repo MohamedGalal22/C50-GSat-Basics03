@@ -144,14 +144,24 @@ namespace C_BasicsSession03
             #endregion
 
             #region Q14
-            //Write a do-while loop that prints "Checking book..." exactly 3 times.
-            int i = 0;
-            do
-            {
-                Console.WriteLine("Checking book...");
-                i++;
-            } while (i < 3); 
+            ////Write a do-while loop that prints "Checking book..." exactly 3 times.
+            //int i = 0;
+            //do
+            //{
+            //    Console.WriteLine("Checking book...");
+            //    i++;
+            //} while (i < 3); 
             #endregion
+
+            #region Q15
+            //Using the same books array, use a foreach loop to print every book title.
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            foreach (var item in books)
+            {
+                Console.WriteLine(item);
+            } 
+            #endregion
+
         }
     }
 }
