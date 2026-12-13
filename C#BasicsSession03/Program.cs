@@ -28,11 +28,21 @@ namespace C_BasicsSession03
             #endregion
 
             #region Q3
-            //Create a StringBuilder, Append() the text "Book List", then Append() " - Updated" onto the same
-            //object. Print the final result.
+            ////Create a StringBuilder, Append() the text "Book List", then Append() " - Updated" onto the same
+            ////object. Print the final result.
+            //StringBuilder s = new StringBuilder();
+            //s.Append("Book List");
+            //s.Append(" - Updated");
+            //Console.WriteLine(s.ToString()); 
+            #endregion
+
+            #region Q4
+            //Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library".
+            //Print the result.
             StringBuilder s = new StringBuilder();
             s.Append("Book List");
             s.Append(" - Updated");
+            s.Replace("Book List", "Library");
             Console.WriteLine(s.ToString()); 
             #endregion
         }
