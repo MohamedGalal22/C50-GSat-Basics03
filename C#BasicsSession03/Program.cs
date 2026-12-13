@@ -163,18 +163,32 @@ namespace C_BasicsSession03
             #endregion
 
             #region Q16
-            //Using the same books array, loop through it and print each title, but stop completely (break) once
-            //you reach "Refactoring".
-            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
-            for (int i = 0; i < books.Length; i++)
-            {
-                if (books[i] == "Refactoring")
-                {
-                    break;
-                }
-                Console.WriteLine($"{i + 1}. {books[i]}");
-            }
+            ////Using the same books array, loop through it and print each title, but stop completely (break) once
+            ////you reach "Refactoring".
+            //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            //for (int i = 0; i < books.Length; i++)
+            //{
+            //    if (books[i] == "Refactoring")
+            //    {
+            //        break;
+            //    }
+            //    Console.WriteLine($"{i + 1}. {books[i]}");
+            //}
 
+            #endregion
+
+            #region Q17
+            //Using the same books array, print every title except "The Pragmatic Programmer" (skip it with
+            //continue, don't stop the loop).
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            foreach (var book in books)
+            {
+                if (book == "The Pragmatic Programmer")
+                {
+                    continue;
+                }
+                Console.WriteLine(book);
+            } 
             #endregion
         }
     }
