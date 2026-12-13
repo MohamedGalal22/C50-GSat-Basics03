@@ -1,4 +1,5 @@
 ﻿using System.Drawing;
+using System.Runtime.Intrinsics.X86;
 using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Channels;
@@ -178,18 +179,35 @@ namespace C_BasicsSession03
             #endregion
 
             #region Q17
-            //Using the same books array, print every title except "The Pragmatic Programmer" (skip it with
-            //continue, don't stop the loop).
-            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
-            foreach (var book in books)
-            {
-                if (book == "The Pragmatic Programmer")
-                {
-                    continue;
-                }
-                Console.WriteLine(book);
-            } 
+            ////Using the same books array, print every title except "The Pragmatic Programmer" (skip it with
+            ////continue, don't stop the loop).
+            //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            //foreach (var book in books)
+            //{
+            //    if (book == "The Pragmatic Programmer")
+            //    {
+            //        continue;
+            //    }
+            //    Console.WriteLine(book);
+            //} 
             #endregion
+
+            #region Q18
+            //Write a method PrintFirstBook() that prints the first book in the books array. If the array is empty,
+            //use return to exit the method early instead of printing anything.
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            string[] emptyBooks = { };
+            PrintFirstBook(books);
+            PrintFirstBook(emptyBooks); 
+            #endregion
+        }
+        public static void PrintFirstBook(string[] books)
+        {
+            if(books.Length == 0 || books == null)
+            {
+                return;
+            }
+            Console.WriteLine(books[0]);
         }
     }
 }
