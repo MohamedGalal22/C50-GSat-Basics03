@@ -37,13 +37,22 @@ namespace C_BasicsSession03
             #endregion
 
             #region Q4
-            //Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library".
-            //Print the result.
-            StringBuilder s = new StringBuilder();
-            s.Append("Book List");
-            s.Append(" - Updated");
-            s.Replace("Book List", "Library");
-            Console.WriteLine(s.ToString()); 
+            ////Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library".
+            ////Print the result.
+            //StringBuilder s = new StringBuilder();
+            //s.Append("Book List");
+            //s.Append(" - Updated");
+            //s.Replace("Book List", "Library");
+            //Console.WriteLine(s.ToString()); 
+            #endregion
+
+            #region Q5
+            //Given string title = "Clean Code"; and int pages = 464;, build the sentence "Book: Clean Code,
+            //Pages: 464" using the + operator.
+            string title = "Clean Code";
+            int pages = 464;
+            string sentence = "Book: " + title + ", Pages: " + pages;
+            Console.WriteLine(sentence); 
             #endregion
         }
     }
